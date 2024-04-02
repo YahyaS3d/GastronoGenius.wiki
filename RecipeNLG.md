@@ -14,4 +14,6 @@ RecipeNLG – a novel dataset of cooking recipes. We discuss the data collection
 The system provides an innovative and interesting solution for each of these audiences, by providing access to personalized recipes according to ingredients and dietary preferences, thus improving the experience of cooking and daily nutrition.
 Analyzing a database of more than 4 GB by using practical graphical analysis methods and displaying the details to the user through an easy-to-use platform. The analysis is built using artificial intelligence techniques and ChatGPT API
 
-## System Design Specifications (SDS) 
+## High-level view
+![Untitled](https://github.com/YahyaS3d/GastronoGenius/assets/74425218/623e53c9-7fef-4263-b989-bc131d8757ed)
+
